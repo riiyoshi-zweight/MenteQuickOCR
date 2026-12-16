@@ -350,7 +350,7 @@ export async function POST(request: NextRequest) {
 
     // OpenAI Vision APIを呼び出し
     const response = await getOpenAI().chat.completions.create({
-      model: 'gpt-5',
+      model: 'gpt-6.2-sol',
       messages: [
         {
           role: 'system',
